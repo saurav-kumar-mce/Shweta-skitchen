@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* dot-leader receipt style for menu items */
+.leader {
+  flex: 1;
+  border-bottom: 1px dotted theme("colors.muted");
+  margin: 0 0.6rem;
+  transform: translateY(-4px);
+}

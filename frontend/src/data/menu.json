@@ -1,0 +1,23 @@
+[
+  {
+    "category": "Thalis",
+    "items": [
+      { "name": "Veg Thali", "description": "Season Vegetable, Rice, chapati, papad", "price": 120 },
+      { "name": "Veg Premium Thali", "description": "Paneer Masala, dal, rice, chapati, salad, papad", "price": 180 }
+    ]
+  },
+  {
+    "category": "Tiffin Specials",
+    "items": [
+      { "name": " Aaaloo Paratha ", "description": "Two Aaloo Paratha with ghee and Pickle", "price": 100 },
+      { "name": "Roti ", "description": "Roti, sabzi, salad", "price": 80 }
+    ]
+  },
+  {
+    "category": "Snacks",
+    "items": [
+      { "name": "Sandwich", "description": "Veg Grilled Sandwitch", "price": 50 },
+      { "name": "Sabudana Vada", "description": "Crisp sago and peanut fritters", "price": 100 }
+    ]
+  }
+]

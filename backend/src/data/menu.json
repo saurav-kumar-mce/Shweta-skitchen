@@ -1,0 +1,23 @@
+[
+  {
+    "category": "Thalis",
+    "items": [
+      { "name": "Maharashtrian Veg Thali", "description": "Bhaji, varan-bhaat, koshimbir, chapati, papad", "price": 180 },
+      { "name": "Deluxe Non-Veg Thali", "description": "Chicken sukka, dal, rice, chapati, salad", "price": 240 }
+    ]
+  },
+  {
+    "category": "Tiffin Specials",
+    "items": [
+      { "name": "Puran Poli Combo", "description": "Two puran poli with ghee and katachi amti", "price": 150 },
+      { "name": "Misal Pav", "description": "Spiced sprouts curry, farsan, pav, lime", "price": 120 }
+    ]
+  },
+  {
+    "category": "Snacks",
+    "items": [
+      { "name": "Kothimbir Vadi", "description": "Steamed and fried coriander gram-flour bites", "price": 90 },
+      { "name": "Sabudana Vada", "description": "Crisp sago and peanut fritters", "price": 100 }
+    ]
+  }
+]
