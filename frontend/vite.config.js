@@ -7,5 +7,5 @@ import react from "@vitejs/plugin-react";
 // Netlify, Vercel, Railway, Render, or a custom domain.
 export default defineConfig({
   plugins: [react()],
-  base: "/shweta-skitchen/",
+  base: "/Shweta-skitchen/",
 });
